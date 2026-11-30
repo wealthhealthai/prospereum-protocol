@@ -54,8 +54,8 @@
         "title": "# GOODNIGHT.md — 2026-11-29"
       },
       "reports/daily.yaml": {
-        "bytes": 2828,
-        "sha256": "8c89e61de335c6580174523c95cdb3db36ef1739c3149dd82db80be22144f902",
+        "bytes": 2921,
+        "sha256": "92415e2d178a070cc968ef38e9c4b1501f301330e32583046ca88ae592add925",
         "parsed_date": "2026-11-29"
       },
       "memory/2026-11-29.md": {
@@ -75,10 +75,15 @@
   "wiki_sources": ["workspace-kin/memory/2026-11-29.md", "workspace-kin/reports/keeper-preflight-latest.json"],
   "wiki_status": "current: reviewed all three Kin-owned pages; November 29 reconfirmed current epoch 31, backlog 8-30, and the existing blockers already synthesized on November 24, so no timestamp-only edit was made",
   "backup": {
-    "status": "pending",
+    "status": "verified",
     "type": "git_remote",
-    "method": "reviewed maintenance-only commit through the managed proxy/CA environment, followed by exact remote SHA verification",
-    "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-11-29.md, and reports/phoenix/2026-11-29.json only"
+    "method": "reviewed maintenance-only commit pushed through the managed proxy/CA environment; exact local and remote branch SHAs matched",
+    "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-11-29.md, and reports/phoenix/2026-11-29.json only",
+    "commit": "1bb49331505b5173f518f0e311466c7bdebc561c",
+    "remote": "origin/master",
+    "verified_remote_sha": "1bb49331505b5173f518f0e311466c7bdebc561c",
+    "commit_reachable_on_remote": true,
+    "verified_at": "2026-11-30T03:50:57-08:00"
   },
   "memory_md_loaded": false,
   "memory_md_reason": "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched.",
