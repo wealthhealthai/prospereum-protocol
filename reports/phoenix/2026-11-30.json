@@ -1,0 +1,88 @@
+{
+  "agent": "kin",
+  "closed_date": "2026-11-30",
+  "generated_at": "2026-12-01T03:48:05-08:00",
+  "dispatch_type": "scheduled_phoenix",
+  "status": "completed_with_blockers",
+  "evidence": {
+    "activity": [
+      "No new Prospereum/Midas product or engineering activity was evidenced for November 30.",
+      "Website PR #1 remained REQUEST CHANGES / NOT APPROVED at final reviewed head fa9cec75a77bc6c174d3d589c7c2e4fb07a515be; the 3/3 remediation loop remained exhausted.",
+      "No closed-day evidence established a new website sprint, merge, deployment, migration restart, Safe action, or transaction.",
+      "Ran a read-only Base keeper preflight at 21:00 PT; 23 closed epochs remained unfinalized."
+    ],
+    "source_files": ["memory/2026-11-30.md", "memory/2026-11-29.md", "reports/keeper-preflight-latest.json"],
+    "git_window": {
+      "product_commits": 0,
+      "maintenance_commits": ["1bb49331505b5173f518f0e311466c7bdebc561c", "f68a9e97b2493927f2b33d47b858a3806c1247c6"],
+      "maintenance_scope": "prior November 29 PHOENIX closeout and backup verification"
+    },
+    "keeper": {
+      "checked_at_utc": "2026-12-01T05:00:32Z",
+      "block_number": 64554249,
+      "current_epoch": 31,
+      "last_finalized_epoch": 7,
+      "keeper_balance_wei": "0",
+      "gas_price_wei": "6000000",
+      "required_ceiling_wei": "36000000000000",
+      "closed_unfinalized_epochs": "8-30",
+      "closed_unfinalized_epoch_count": 23,
+      "blockers": ["BLOCKED_SIGNER", "BLOCKED_FUNDING"],
+      "credentials_read": false,
+      "legacy_script_executed": false,
+      "gas_safeguards_changed": false,
+      "transactions_submitted": false
+    }
+  },
+  "protocol": {
+    "engineering_activity": "none evidenced",
+    "website_review_verdict": "REQUEST CHANGES / NOT APPROVED",
+    "fix_loop": "3/3 exhausted; new sprint requires explicit Jason or Shu authorization",
+    "migration_restarted": false,
+    "deployments_changed": false,
+    "decisions_changed": false,
+    "contracts_changed": false,
+    "transactions_submitted": false
+  },
+  "artifacts": ["memory/2026-11-30.md", "reports/phoenix/2026-11-30.json", "GOODNIGHT.md", "reports/daily.yaml"],
+  "artifact_readbacks": {
+    "status": "verified",
+    "files": {
+      "GOODNIGHT.md": {
+        "bytes": 3520,
+        "sha256": "8d213892acf13d9326fb22bbac40897c5caf65a3ab2820db95f6801f8b7d5d36",
+        "title": "# GOODNIGHT.md — 2026-11-30"
+      },
+      "reports/daily.yaml": {
+        "bytes": 2839,
+        "sha256": "fa5a377d3ae4457521508d4b76b9158cb4383a06a5dc93728a2d81cc0714a52a",
+        "parsed_date": "2026-11-30"
+      },
+      "memory/2026-11-30.md": {
+        "bytes": 2666,
+        "sha256": "cf673ff33d33d93c648530a142f3fe8b60f74a11d66ff339f94740ff1fc2a48a",
+        "phoenix_heading_count": 1
+      },
+      "reports/phoenix/2026-11-30.json": {
+        "json_parse": true,
+        "parsed_closed_date": "2026-11-30",
+        "self_hash_omitted": "receipt cannot contain a stable hash of itself"
+      }
+    }
+  },
+  "wiki_checked_pages": ["wiki/agents/kin.md", "wiki/products/prospereum.md", "wiki/products/midas.md"],
+  "wiki_updated_pages": [],
+  "wiki_sources": ["workspace-kin/memory/2026-11-30.md", "workspace-kin/reports/keeper-preflight-latest.json"],
+  "wiki_status": "current: reviewed all three Kin-owned pages; November 30 reconfirmed current epoch 31, backlog 8-30, and the existing blockers already synthesized on November 24, so no timestamp-only edit was made",
+  "backup": {
+    "status": "pending",
+    "type": "git_remote",
+    "method": "reviewed maintenance-only commit through the managed proxy/CA environment, followed by exact remote SHA verification",
+    "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-11-30.md, and reports/phoenix/2026-11-30.json only"
+  },
+  "memory_md_loaded": false,
+  "memory_md_reason": "Unattended Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched.",
+  "archon_report": {"status": "not sent; no new urgent or decision-worthy fact surfaced", "jason_message_sent": false},
+  "missing_steps": [],
+  "failed_steps": []
+}
