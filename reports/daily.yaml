@@ -1,34 +1,35 @@
 agent: kin
-date: "2026-11-30"
-generated: "2026-12-01T03:48:05-08:00"
+date: "2026-12-01"
+generated: "2026-12-02T03:46:53-08:00"
 
 status: completed_with_blockers
 summary: >
   No new Prospereum/Midas product or engineering activity was evidenced for
-  November 30. Website PR #1 remained REQUEST CHANGES / NOT APPROVED with the
+  December 1. Website PR #1 remained REQUEST CHANGES / NOT APPROVED with the
   3/3 remediation loop exhausted. Keeper finalization remained blocked by
-  signer and funding with 23 closed epochs pending. No deployment, Safe action,
-  credential access, gas-safeguard change, or transaction occurred.
+  signer and funding while the closed backlog advanced to 24 epochs. No
+  deployment, Safe action, credential access, gas-safeguard change, or
+  transaction occurred.
 
 verified_activity:
   - item: "Reviewed the closed-day Git window, deployment record, and decision record; no new product or engineering activity was evidenced."
     source: "git log; projects/prospereum/deployments.md; projects/prospereum/decisions.md"
   - item: "Preserved website PR #1 as NOT APPROVED with the 3/3 remediation loop exhausted; no fourth pass was authorized."
-    source: "memory/2026-11-30.md; GOODNIGHT.md"
-  - item: "Ran a read-only Base keeper preflight at 21:00 PT; signer and funding blockers prevented finalization."
+    source: "memory/2026-12-01.md; GOODNIGHT.md"
+  - item: "Ran a read-only Base keeper preflight at 21:00 PT; current epoch advanced to 32 and signer/funding blockers prevented finalization."
     source: "reports/keeper-preflight-latest.json"
 
 keeper:
-  checked_at_utc: "2026-12-01T05:00:32Z"
-  local_run_date: "2026-11-30"
-  block_number: 64554249
-  current_epoch: 31
+  checked_at_utc: "2026-12-02T05:00:43Z"
+  local_run_date: "2026-12-01"
+  block_number: 64986278
+  current_epoch: 32
   last_finalized_epoch: 7
   keeper_balance_wei: "0"
   gas_price_wei: "6000000"
   required_ceiling_wei: "36000000000000"
-  closed_unfinalized_epochs: "8-30"
-  closed_unfinalized_epoch_count: 23
+  closed_unfinalized_epochs: "8-31"
+  closed_unfinalized_epoch_count: 24
   blockers: ["BLOCKED_SIGNER", "BLOCKED_FUNDING"]
   credentials_read: false
   legacy_script_executed: false
@@ -46,13 +47,13 @@ protocol:
   contracts_changed: false
 
 maintenance:
-  closeout_date: "2026-11-30"
-  prior_day_closeout_commits: ["1bb49331505b5173f518f0e311466c7bdebc561c", "f68a9e97b2493927f2b33d47b858a3806c1247c6"]
-  artifact_readback_status: "verified: GOODNIGHT title/date, daily YAML date, single closed-date PHOENIX heading, and receipt JSON closed_date all matched 2026-11-30"
+  closeout_date: "2026-12-01"
+  prior_day_closeout_commits: ["c496d82f2de2553f2834b756e43d9d52f145a3d2", "0ddd2c128506780a252645cb8d609bcf93136da4"]
+  artifact_readback_status: "verified: GOODNIGHT title/date, daily YAML date, single closed-date PHOENIX heading, and receipt JSON closed_date all matched 2026-12-01"
   memory_md_loaded: false
-  memory_md_reason: "Unattended Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched."
-  backup_status: "reviewed maintenance-only closeout commit c496d82f2de2553f2834b756e43d9d52f145a3d2 pushed and verified as the exact origin/master head at 2026-12-01T03:49:55-08:00"
-  wiki_status: "current: reviewed wiki/agents/kin.md, wiki/products/prospereum.md, and wiki/products/midas.md; November 30 reconfirmed the November 24 durable state and required no timestamp-only edit"
-  escalation_status: "none; no new urgent or decision-worthy fact surfaced and no Jason message was sent"
+  memory_md_reason: "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched."
+  backup_status: "pending reviewed maintenance-only commit and exact remote verification"
+  wiki_status: "updated: reviewed all Kin-owned pages; updated wiki/agents/kin.md and wiki/products/prospereum.md for current epoch 32 and backlog 8-31; wiki/products/midas.md remained current"
+  escalation_status: "none; the weekly epoch/backlog advance was expected operational state, no new urgent decision surfaced, and no Jason message was sent"
   missing_steps: []
   failed_steps: []
