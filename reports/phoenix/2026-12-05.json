@@ -1,0 +1,83 @@
+{
+  "agent": "kin",
+  "closed_date": "2026-12-05",
+  "generated_at": "2026-12-06T03:48:38-08:00",
+  "dispatch_type": "scheduled_phoenix",
+  "status": "completed_with_blockers",
+  "evidence": {
+    "activity": [
+      "No new Prospereum/Midas product or engineering activity was evidenced for December 5.",
+      "Website PR #1 remained REQUEST CHANGES / NOT APPROVED at final reviewed head fa9cec75a77bc6c174d3d589c7c2e4fb07a515be; the 3/3 remediation loop remained exhausted.",
+      "No closed-day evidence established a new website sprint, merge, deployment, migration restart, Safe action, or transaction.",
+      "Ran a read-only Base keeper preflight at 21:00 PT; 24 closed epochs remained unfinalized."
+    ],
+    "source_files": ["memory/2026-12-05.md", "memory/2026-12-04.md", "reports/keeper-preflight-latest.json"],
+    "git_window": {
+      "product_commits": 0,
+      "maintenance_commits": ["3127eb3ece9f8608ae105550dad9fb97922f4c96", "b3f7e2dd9e57207ecb64cac1afd63f46aefd8ca2"],
+      "maintenance_scope": "prior December 4 PHOENIX closeout and backup verification"
+    },
+    "keeper": {
+      "checked_at_utc": "2026-12-06T05:00:27Z",
+      "block_number": 66714220,
+      "current_epoch": 32,
+      "last_finalized_epoch": 7,
+      "keeper_balance_wei": "0",
+      "gas_price_wei": "6000000",
+      "required_ceiling_wei": "36000000000000",
+      "closed_unfinalized_epochs": "8-31",
+      "closed_unfinalized_epoch_count": 24,
+      "blockers": ["BLOCKED_SIGNER", "BLOCKED_FUNDING"],
+      "credentials_read": false,
+      "legacy_script_executed": false,
+      "gas_safeguards_changed": false,
+      "transactions_submitted": false
+    }
+  },
+  "protocol": {
+    "engineering_activity": "none evidenced",
+    "website_review_verdict": "REQUEST CHANGES / NOT APPROVED",
+    "fix_loop": "3/3 exhausted; new sprint requires explicit Jason or Shu authorization",
+    "migration_restarted": false,
+    "deployments_changed": false,
+    "decisions_changed": false,
+    "contracts_changed": false,
+    "transactions_submitted": false
+  },
+  "artifacts": ["memory/2026-12-05.md", "reports/phoenix/2026-12-05.json", "GOODNIGHT.md", "reports/daily.yaml"],
+  "artifact_readbacks": {
+    "status": "verified",
+    "files": {
+      "GOODNIGHT.md": {
+        "bytes": 3514,
+        "sha256": "03f0718a268e58611e177babe4fc98196ca61f5d3b4fc28ccec94afc7f024823",
+        "title": "# GOODNIGHT.md — 2026-12-05"
+      },
+      "reports/daily.yaml": {
+        "bytes": 2817,
+        "sha256": "ef8b10c92ef3fd0fd29c291307b5ce61104f36173296f423f5e37eb975ffa3db",
+        "parsed_date": "2026-12-05"
+      },
+      "memory/2026-12-05.md": {
+        "bytes": 2615,
+        "sha256": "cc9608f9296eb7a124ebdc2d455826ff62365f794636d437bbd29ea158b14abf",
+        "phoenix_heading_count": 1
+      },
+      "reports/phoenix/2026-12-05.json": {
+        "json_parse": true,
+        "parsed_closed_date": "2026-12-05",
+        "self_hash_omitted": "receipt cannot contain a stable hash of itself"
+      }
+    }
+  },
+  "wiki_checked_pages": ["wiki/agents/kin.md", "wiki/products/prospereum.md", "wiki/products/midas.md"],
+  "wiki_updated_pages": [],
+  "wiki_sources": ["workspace-kin/memory/2026-12-05.md", "workspace-kin/reports/keeper-preflight-latest.json"],
+  "wiki_status": "current: December 5 evidence reconfirmed the durable state synthesized on December 1 (epoch 32, backlog 8-31, blockers unchanged); all three Kin-owned pages were reviewed and no page or timestamp was changed",
+  "backup": {"status": "pending", "type": "git_remote", "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-12-05.md, and reports/phoenix/2026-12-05.json only"},
+  "memory_md_loaded": false,
+  "memory_md_reason": "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched.",
+  "archon_report": {"status": "not sent; no new urgent or decision-worthy change surfaced", "jason_message_sent": false},
+  "missing_steps": ["backup commit", "remote verification"],
+  "failed_steps": []
+}
