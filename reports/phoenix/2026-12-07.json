@@ -1,0 +1,93 @@
+{
+  "agent": "kin",
+  "closed_date": "2026-12-07",
+  "generated_at": "2026-12-08T03:49:31-08:00",
+  "dispatch_type": "scheduled_phoenix",
+  "status": "completed_with_blockers",
+  "evidence": {
+    "activity": [
+      "No new Prospereum/Midas product or engineering activity was evidenced for December 7.",
+      "Website PR #1 remained REQUEST CHANGES / NOT APPROVED at final reviewed head fa9cec75a77bc6c174d3d589c7c2e4fb07a515be; the 3/3 remediation loop remained exhausted.",
+      "No closed-day evidence established a new website sprint, merge, deployment, migration restart, Safe action, or transaction.",
+      "Ran a read-only Base keeper preflight at 21:00 PT; 24 closed epochs remained unfinalized."
+    ],
+    "source_files": ["memory/2026-12-07.md", "memory/2026-12-06.md", "reports/keeper-preflight-latest.json"],
+    "git_window": {
+      "product_commits": 0,
+      "maintenance_commits": ["d2f318a5e63761e258cd7cc5070df7551b5c41ee", "da65d36ca4eb517bae87bf569fa1fe032d7ebb14"],
+      "maintenance_scope": "prior December 6 PHOENIX closeout and backup verification"
+    },
+    "keeper": {
+      "checked_at_utc": "2026-12-08T05:00:39Z",
+      "block_number": 67578277,
+      "current_epoch": 32,
+      "last_finalized_epoch": 7,
+      "keeper_balance_wei": "0",
+      "gas_price_wei": "6000000",
+      "required_ceiling_wei": "36000000000000",
+      "closed_unfinalized_epochs": "8-31",
+      "closed_unfinalized_epoch_count": 24,
+      "blockers": ["BLOCKED_SIGNER", "BLOCKED_FUNDING"],
+      "credentials_read": false,
+      "legacy_script_executed": false,
+      "gas_safeguards_changed": false,
+      "transactions_submitted": false
+    }
+  },
+  "protocol": {
+    "engineering_activity": "none evidenced",
+    "website_review_verdict": "REQUEST CHANGES / NOT APPROVED",
+    "fix_loop": "3/3 exhausted; new sprint requires explicit Jason or Shu authorization",
+    "migration_restarted": false,
+    "deployments_changed": false,
+    "decisions_changed": false,
+    "contracts_changed": false,
+    "transactions_submitted": false
+  },
+  "artifacts": ["memory/2026-12-07.md", "reports/phoenix/2026-12-07.json", "GOODNIGHT.md", "reports/daily.yaml"],
+  "artifact_readbacks": {
+    "status": "verified",
+    "files": {
+      "GOODNIGHT.md": {
+        "bytes": 3521,
+        "sha256": "88b4c66a11ec589ee15673276c87e4d9d56290299a78be052a8b629b5296498f",
+        "title": "# GOODNIGHT.md — 2026-12-07"
+      },
+      "reports/daily.yaml": {
+        "bytes": 2775,
+        "sha256": "8fd8144dbc70f5754396738d8be9721919fa4ffb19da6648c5e288d432e8cf55",
+        "parsed_date": "2026-12-07"
+      },
+      "memory/2026-12-07.md": {
+        "bytes": 2615,
+        "sha256": "e52733d9e0da975e698b1c6ab12e5d3baaebfd8f24c1134e04d84b1c0b9c21f5",
+        "phoenix_heading_count": 1
+      },
+      "reports/phoenix/2026-12-07.json": {
+        "json_parse": true,
+        "parsed_closed_date": "2026-12-07",
+        "self_hash_omitted": "receipt cannot contain a stable hash of itself"
+      }
+    }
+  },
+  "wiki_checked_pages": ["wiki/agents/kin.md", "wiki/products/prospereum.md", "wiki/products/midas.md"],
+  "wiki_updated_pages": [],
+  "wiki_sources": ["workspace-kin/memory/2026-12-07.md", "workspace-kin/reports/keeper-preflight-latest.json"],
+  "wiki_status": "current: December 7 evidence reconfirmed the durable state synthesized on December 1 (epoch 32, backlog 8-31, blockers unchanged); all three Kin-owned pages were reviewed and no page or timestamp was changed",
+  "backup": {
+    "status": "pending",
+    "type": "git_remote",
+    "method": "reviewed maintenance-only commit and exact remote readback pending",
+    "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-12-07.md, and reports/phoenix/2026-12-07.json only",
+    "commit": null,
+    "remote": "origin/master",
+    "verified_remote_sha": null,
+    "commit_reachable_on_remote": false,
+    "verified_at": null
+  },
+  "memory_md_loaded": false,
+  "memory_md_reason": "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched.",
+  "archon_report": {"status": "not sent; no new urgent or decision-worthy change surfaced", "jason_message_sent": false},
+  "missing_steps": ["reviewed Git backup commit, push, and exact remote verification"],
+  "failed_steps": []
+}

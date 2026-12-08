@@ -1,11 +1,11 @@
 agent: kin
-date: "2026-12-06"
-generated: "2026-12-07T03:47:06-08:00"
+date: "2026-12-07"
+generated: "2026-12-08T03:47:45-08:00"
 
 status: completed_with_blockers
 summary: >
   No new Prospereum/Midas product or engineering activity was evidenced for
-  December 6. Website PR #1 remained REQUEST CHANGES / NOT APPROVED with the
+  December 7. Website PR #1 remained REQUEST CHANGES / NOT APPROVED with the
   3/3 remediation loop exhausted. Keeper finalization remained blocked by
   signer and funding, with 24 epochs still pending. No deployment, Safe
   action, credential access, gas-safeguard change, or transaction occurred.
@@ -14,19 +14,19 @@ verified_activity:
   - item: "Reviewed the closed-day Git window, deployment record, and decision record; no new product or engineering activity was evidenced."
     source: "git log; projects/prospereum/deployments.md; projects/prospereum/decisions.md"
   - item: "Preserved website PR #1 as NOT APPROVED with the 3/3 remediation loop exhausted; no fourth pass was authorized."
-    source: "memory/2026-12-06.md; GOODNIGHT.md"
+    source: "memory/2026-12-07.md; GOODNIGHT.md"
   - item: "Ran a read-only Base keeper preflight at 21:00 PT; signer/funding blockers prevented finalization."
     source: "reports/keeper-preflight-latest.json"
 
 keeper:
-  checked_at_utc: "2026-12-07T05:00:36Z"
-  local_run_date: "2026-12-06"
-  block_number: 67146266
+  checked_at_utc: "2026-12-08T05:00:39Z"
+  local_run_date: "2026-12-07"
+  block_number: 67578277
   current_epoch: 32
   last_finalized_epoch: 7
   keeper_balance_wei: "0"
-  gas_price_wei: "8548629"
-  required_ceiling_wei: "51291774000000"
+  gas_price_wei: "6000000"
+  required_ceiling_wei: "36000000000000"
   closed_unfinalized_epochs: "8-31"
   closed_unfinalized_epoch_count: 24
   blockers: ["BLOCKED_SIGNER", "BLOCKED_FUNDING"]
@@ -46,13 +46,13 @@ protocol:
   contracts_changed: false
 
 maintenance:
-  closeout_date: "2026-12-06"
-  prior_day_closeout_commits: ["eab204805206f6049a6b5102ebd45bb240c142cb", "ceb4b2c847e48412c21402663898ab443a30ec22"]
-  artifact_readback_status: "verified: GOODNIGHT title/date, daily YAML date, single closed-date PHOENIX heading, and receipt JSON closed_date all matched 2026-12-06"
+  closeout_date: "2026-12-07"
+  prior_day_closeout_commits: ["d2f318a5e63761e258cd7cc5070df7551b5c41ee", "da65d36ca4eb517bae87bf569fa1fe032d7ebb14"]
+  artifact_readback_status: "verified: GOODNIGHT title/date, daily YAML date, single closed-date PHOENIX heading, and receipt JSON closed_date all matched 2026-12-07"
   memory_md_loaded: false
   memory_md_reason: "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched."
-  backup_status: "reviewed maintenance-only closeout commit d2f318a5e63761e258cd7cc5070df7551b5c41ee pushed and verified as the exact origin/master head at 2026-12-07T03:49:18-08:00"
-  wiki_status: "current: reviewed all Kin-owned pages; December 6 reconfirmed the December 1 durable state, so no page or timestamp was changed"
+  backup_status: "pending reviewed maintenance-only Git commit, push, and exact remote readback"
+  wiki_status: "current: reviewed all Kin-owned pages; December 7 reconfirmed the December 1 durable state, so no page or timestamp was changed"
   escalation_status: "none; no new urgent or decision-worthy change surfaced and no Jason message was sent"
   missing_steps: []
   failed_steps: []
