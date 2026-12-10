@@ -94,3 +94,9 @@ Contract rebuild begins immediately. Any spec changes after this point require S
 | External audit | Yes, required before mainnet. Cantina private review, budget $5-8K. Outreach submitted 2026-03-26. | Shu | 2026-03-26 |
 | Launch target | Mainnet ~April 4-7, 2026. Base Sepolia testnet March 28 (post v3.2 rebuild). | Shu | 2026-03-26 |
 | v3.2 contract rebuild | Full rebuild required. v2.3 contracts (deployed on Base Sepolia) are superseded. Rebuild starts after Jason + Shu approve v3.2 spec. | Kin | 2026-03-26 |
+
+## Design rule — signature-agnostic authorisation (PSRE post-quantum plan v1 §4 A2; 2026-12-10)
+
+| Decision | Value | Rationale | By | Date |
+|----------|-------|-----------|----|------|
+| Vault and member authorisation | Vaults identify partners and members by address; signature validation is the account's job. Every authorisation path in PartnerVault, CustomerVault, PartnerVaultFactory, StakingVault and RewardEngine is an `msg.sender` address comparison — no `ecrecover`, no EIP-712, no ERC-1271 call, no ERC-20 permit on PSRE, no EOA-only guard (the only `code.length` checks are RewardEngine's must-be-contract guards). The caller's own account — an injected EOA wallet, a Safe, an ERC-4337 smart account, later an EIP-8141 native account — decides the signature scheme; no PSRE contract verifies a signature itself, ever (plan §4 A3). The partners page / SDK must support connecting a smart account, not only an injected EOA wallet. | A post-quantum wallet or account works on the day a vendor ships one, with no contract change and no token migration. Pinned by `test/SignatureAgnostic.t.sol` (a contract account with no signature logic acts as partner end to end and as member; a future EOA-only check or signature path fails those tests). | Fire (plan v1, 8 Dec 2026); Shu's review pending | 2026-12-10 |
