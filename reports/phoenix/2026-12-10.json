@@ -1,0 +1,118 @@
+{
+  "agent": "kin",
+  "closed_date": "2026-12-10",
+  "generated_at": "2026-12-11T03:47:16-08:00",
+  "dispatch_type": "scheduled_phoenix",
+  "status": "completed_with_blockers",
+  "evidence": {
+    "activity": [
+      "No new Prospereum/Midas product or engineering activity was evidenced for December 10.",
+      "Website PR #1 remained REQUEST CHANGES / NOT APPROVED at final reviewed head fa9cec75a77bc6c174d3d589c7c2e4fb07a515be; the 3/3 remediation loop remained exhausted.",
+      "No closed-day evidence established a new website sprint, merge, deployment, migration restart, Safe action, or transaction.",
+      "Ran a read-only Base keeper preflight at 21:00 PT; 25 closed epochs remained unfinalized."
+    ],
+    "source_files": [
+      "memory/2026-12-10.md",
+      "memory/2026-12-09.md",
+      "reports/keeper-preflight-latest.json"
+    ],
+    "git_window": {
+      "product_commits": 0,
+      "maintenance_commits": [
+        "b967a44b42729890462e7c90caf6b0e4f2cf9e46",
+        "464a00a98df6c6213c1e6e480ec5f0f7d80198ea"
+      ],
+      "maintenance_scope": "prior December 9 PHOENIX closeout and backup verification"
+    },
+    "keeper": {
+      "checked_at_utc": "2026-12-11T05:00:47Z",
+      "block_number": 68874258,
+      "current_epoch": 33,
+      "last_finalized_epoch": 7,
+      "keeper_balance_wei": "0",
+      "gas_price_wei": "6001065",
+      "required_ceiling_wei": "36006390000000",
+      "closed_unfinalized_epochs": "8-32",
+      "closed_unfinalized_epoch_count": 25,
+      "blockers": [
+        "BLOCKED_SIGNER",
+        "BLOCKED_FUNDING"
+      ],
+      "credentials_read": false,
+      "legacy_script_executed": false,
+      "gas_safeguards_changed": false,
+      "transactions_submitted": false
+    }
+  },
+  "protocol": {
+    "engineering_activity": "none evidenced",
+    "website_review_verdict": "REQUEST CHANGES / NOT APPROVED",
+    "fix_loop": "3/3 exhausted; new sprint requires explicit Jason or Shu authorization",
+    "migration_restarted": false,
+    "deployments_changed": false,
+    "decisions_changed": false,
+    "contracts_changed": false,
+    "transactions_submitted": false
+  },
+  "artifacts": [
+    "memory/2026-12-10.md",
+    "reports/phoenix/2026-12-10.json",
+    "GOODNIGHT.md",
+    "reports/daily.yaml"
+  ],
+  "artifact_readbacks": {
+    "status": "verified",
+    "files": {
+      "GOODNIGHT.md": {
+        "bytes": 3528,
+        "sha256": "df8546a6240b5fe55a3715cc5dcfb8a10661f1bf1427a9e5f564ce52f48b2a4d",
+        "title": "# GOODNIGHT.md \u2014 2026-12-10"
+      },
+      "reports/daily.yaml": {
+        "bytes": 2603,
+        "sha256": "473bb6fa2f4bd91f50b2ae01b5c14ecb4a9792de7b58aab2287f1c9a1abcd8bf",
+        "parsed_date": "2026-12-10"
+      },
+      "memory/2026-12-10.md": {
+        "bytes": 2618,
+        "sha256": "c1cdbd25cc0a6b567a4277588f6a968685d48c6051e198609c7b03497b16df32",
+        "phoenix_heading_count": 1
+      },
+      "reports/phoenix/2026-12-10.json": {
+        "json_parse": true,
+        "parsed_closed_date": "2026-12-10",
+        "self_hash_omitted": "receipt cannot contain a stable hash of itself"
+      }
+    }
+  },
+  "wiki_checked_pages": [
+    "wiki/agents/kin.md",
+    "wiki/products/prospereum.md",
+    "wiki/products/midas.md"
+  ],
+  "wiki_updated_pages": [],
+  "wiki_sources": [
+    "workspace-kin/memory/2026-12-10.md",
+    "workspace-kin/reports/keeper-preflight-latest.json"
+  ],
+  "wiki_status": "current: December 10 evidence reconfirmed the durable state synthesized on December 8 (epoch 33, backlog 8-32, blockers unchanged); all three Kin-owned pages were reviewed and no page or timestamp was changed",
+  "backup": {
+    "status": "pending",
+    "type": "git_remote",
+    "method": "reviewed maintenance-only commit pending",
+    "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-12-10.md, and reports/phoenix/2026-12-10.json only",
+    "commit": null,
+    "remote": "origin/master",
+    "verified_remote_sha": null,
+    "commit_reachable_on_remote": false,
+    "verified_at": null
+  },
+  "memory_md_loaded": false,
+  "memory_md_reason": "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched.",
+  "archon_report": {
+    "status": "not sent; no new urgent or decision-worthy change surfaced",
+    "jason_message_sent": false
+  },
+  "missing_steps": [],
+  "failed_steps": []
+}
