@@ -69,8 +69,8 @@
         "title": "# GOODNIGHT.md \u2014 2026-12-10"
       },
       "reports/daily.yaml": {
-        "bytes": 2603,
-        "sha256": "473bb6fa2f4bd91f50b2ae01b5c14ecb4a9792de7b58aab2287f1c9a1abcd8bf",
+        "bytes": 2869,
+        "sha256": "65d577fdfd8f889abd15d504b569e6b43b79a4250dd17d19abfd4d06df1ec127",
         "parsed_date": "2026-12-10"
       },
       "memory/2026-12-10.md": {
@@ -97,15 +97,15 @@
   ],
   "wiki_status": "current: December 10 evidence reconfirmed the durable state synthesized on December 8 (epoch 33, backlog 8-32, blockers unchanged); all three Kin-owned pages were reviewed and no page or timestamp was changed",
   "backup": {
-    "status": "pending",
+    "status": "verified",
     "type": "git_remote",
-    "method": "reviewed maintenance-only commit pending",
+    "method": "reviewed maintenance-only commit pushed through the managed proxy/CA environment; exact local and remote branch SHAs matched",
     "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-12-10.md, and reports/phoenix/2026-12-10.json only",
-    "commit": null,
+    "commit": "acb673c0809af39c386acd0dcca814b70846fc27",
     "remote": "origin/master",
-    "verified_remote_sha": null,
-    "commit_reachable_on_remote": false,
-    "verified_at": null
+    "verified_remote_sha": "acb673c0809af39c386acd0dcca814b70846fc27",
+    "commit_reachable_on_remote": true,
+    "verified_at": "2026-12-11T03:47:42-08:00"
   },
   "memory_md_loaded": false,
   "memory_md_reason": "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched.",
