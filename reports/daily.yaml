@@ -1,33 +1,38 @@
 agent: kin
-date: "2026-12-14"
-generated: "2026-12-15T03:48:30-08:00"
+date: "2026-12-15"
+generated: "2026-12-16T03:49:52-08:00"
 
 status: completed_with_blockers
 summary: >
   No new Prospereum/Midas product or engineering activity was evidenced for
-  December 14. Website PR #1 remained REQUEST CHANGES / NOT APPROVED with the
+  December 15. Website PR #1 remained REQUEST CHANGES / NOT APPROVED with the
   3/3 remediation loop exhausted. Keeper finalization remained blocked by
-  signer and funding, with 25 epochs still pending. No deployment, Safe
-  action, signing-path execution, or transaction occurred.
+  signer and funding. Timestamps derive 26 closed pending epochs,
+  while the generated receipt overcounted by including open epoch 34.
+  No deployment, Safe action, signing-path execution, or transaction occurred.
 
 verified_activity:
   - item: "Reviewed the closed-day Git window, deployment record, and decision record; no new product or engineering activity was evidenced."
     source: "git log; projects/prospereum/deployments.md; projects/prospereum/decisions.md"
   - item: "Preserved website PR #1 as NOT APPROVED with the 3/3 remediation loop exhausted; no fourth pass was authorized."
-    source: "memory/2026-12-14.md; GOODNIGHT.md"
+    source: "memory/2026-12-15.md; GOODNIGHT.md"
   - item: "Ran a read-only Base keeper preflight at 21:00 PT; signer/funding blockers prevented finalization."
     source: "reports/keeper-preflight-latest.json"
+  - item: "Verified the receipt count defect against RewardEngine's current-epoch rule: only epochs strictly below currentEpochId are finalizable."
+    source: "reports/keeper-preflight-latest.json; contracts/periphery/RewardEngine.sol:427"
 
 keeper:
-  checked_at_utc: "2026-12-15T05:01:15Z"
-  local_run_date: "2026-12-14"
-  current_epoch: 33
+  checked_at_utc: "2026-12-16T05:00:34Z"
+  local_run_date: "2026-12-15"
+  current_epoch_derived: 34
   last_finalized_epoch: 7
   keeper_balance_wei: "0"
   gas_price_wei: "6000000"
   required_ceiling_wei: "36000000000000"
-  closed_unfinalized_epochs: "8-32"
-  closed_unfinalized_epoch_count: 25
+  closed_unfinalized_epochs: "8-33"
+  closed_unfinalized_epoch_count: 26
+  receipt_pending_epoch_count: 27
+  receipt_count_status: "incorrect: includes open current epoch 34"
   blockers: ["BLOCKED_SIGNER", "BLOCKED_FUNDING"]
   legacy_script_executed: false
   transactions_submitted: false
@@ -43,13 +48,13 @@ protocol:
   contracts_changed: false
 
 maintenance:
-  closeout_date: "2026-12-14"
-  prior_day_closeout_commits: ["3ea219fbb876d8c7ac25a1e568f3b8205f0abac4", "f7cadba7985d24a4950564504e1903592400ae7a"]
-  artifact_readback_status: "verified: GOODNIGHT title/date, daily YAML date, single closed-date PHOENIX heading, and receipt JSON closed_date all matched 2026-12-14"
+  closeout_date: "2026-12-15"
+  prior_day_closeout_commits: ["645485d629fd676d706c786e47a5da7e45c170fc", "b5e3e3a1b612384117a27f117a4e9d629e87572b"]
+  artifact_readback_status: "pending verification"
   memory_md_loaded: false
   memory_md_reason: "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched."
-  backup_status: "reviewed maintenance-only closeout commit b5e3e3a1b612384117a27f117a4e9d629e87572b pushed and verified as the exact origin/master head at 2026-12-15T03:49:26-08:00"
-  wiki_status: "current: all three Kin-owned pages reviewed; December 14 reconfirmed the December 8 durable state, so no page or timestamp was changed"
-  escalation_status: "none; no new urgent or decision-worthy change surfaced and no Jason message was sent"
+  backup_status: "pending reviewed maintenance-only Git backup"
+  wiki_status: "updated: wiki/agents/kin.md and wiki/products/prospereum.md now record current epoch 34, closed backlog 8-33 (26), and the receipt overcount; wiki/products/midas.md reviewed current"
+  escalation_status: "accepted into Archon's queue; delivery/completion unconfirmed (runId 617608f0-b5d2-454b-8092-329116b0581d)"
   missing_steps: []
   failed_steps: []
