@@ -50,10 +50,10 @@ protocol:
 maintenance:
   closeout_date: "2026-12-16"
   prior_day_closeout_commits: ["76ea5a9103896c2b207bce8420802900fc453b75", "f7fa68de3fec4780d609e4d710193605d98eb5fb"]
-  artifact_readback_status: "pending verification"
+  artifact_readback_status: "verified: GOODNIGHT title/date, daily YAML date, single closed-date PHOENIX heading, and receipt JSON closed_date all matched 2026-12-16"
   memory_md_loaded: false
   memory_md_reason: "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched."
-  backup_status: "pending reviewed maintenance-only Git backup"
+  backup_status: "reviewed maintenance-only closeout commit 9295aa8d00f085f7f3a463b6f48e31ccc0b37b85 pushed and verified as the exact origin/master head at 2026-12-17T03:49:49-08:00"
   wiki_status: "updated: wiki/agents/kin.md and wiki/products/prospereum.md record the corrected pending count of 26; wiki/products/midas.md reviewed current"
   escalation_status: "correction follow-up accepted into Archon's queue; delivery/completion unconfirmed (runId f86c0acd-164f-4832-9014-620a652b8298)"
   missing_steps: []
