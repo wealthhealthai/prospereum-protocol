@@ -17,9 +17,9 @@
         "sha256": "24deffc355a35dd1ff64ee352b4066d2ec9a06847e7d936b5d2d1ee17c585c1c"
       },
       "reports/daily.yaml": {
-        "bytes": 2818,
+        "bytes": 3053,
         "parsed_date": "2026-12-18",
-        "sha256": "fd02760b82bd1e309b7879862fef00c511aa89a7f67d211ff0ce5516957d617e"
+        "sha256": "63e73731e09798994617c2d08cf6114915c4f0e0a8326dea5ef242fc4fd014f7"
       },
       "reports/phoenix/2026-12-18.json": {
         "json_parse": true,
@@ -27,7 +27,7 @@
         "self_hash_omitted": "receipt cannot contain a stable hash of itself"
       }
     },
-    "status": "pending verification"
+    "status": "verified"
   },
   "artifacts": [
     "memory/2026-12-18.md",
@@ -36,11 +36,15 @@
     "reports/daily.yaml"
   ],
   "backup": {
-    "method": "reviewed maintenance-only commit pending",
+    "commit": "351064b301f741a7f1983423af802caa2da11c5c",
+    "commit_reachable_on_remote": true,
+    "method": "reviewed maintenance-only commit pushed through the managed proxy/CA environment; exact local and remote branch SHAs matched",
     "remote": "origin/master",
     "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-12-18.md, and reports/phoenix/2026-12-18.json only",
-    "status": "pending",
-    "type": "git_remote"
+    "status": "verified",
+    "type": "git_remote",
+    "verified_at": "2026-12-19T03:49:22-08:00",
+    "verified_remote_sha": "351064b301f741a7f1983423af802caa2da11c5c"
   },
   "closed_date": "2026-12-18",
   "dispatch_type": "scheduled_phoenix",
