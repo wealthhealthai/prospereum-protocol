@@ -48,10 +48,10 @@ protocol:
 maintenance:
   closeout_date: "2026-12-20"
   prior_day_closeout_commits: ["3a501359a04b72381bf29018ed4472d2be373a09", "07896a3ca9baae1a4575d531104e3cc37efb0673"]
-  artifact_readback_status: "pending verification"
+  artifact_readback_status: "verified: GOODNIGHT title/date, daily YAML date, single closed-date PHOENIX heading, and receipt JSON closed_date all matched 2026-12-20"
   memory_md_loaded: false
   memory_md_reason: "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched."
-  backup_status: "pending reviewed maintenance-only Git backup"
+  backup_status: "reviewed maintenance-only closeout commit 67c8e1e847bff3bb0227cc75b4ab8fae513ad546 pushed and verified as the exact origin/master head at 2026-12-21T03:48:07-08:00"
   wiki_status: "current: all three Kin-owned pages reviewed; December 20 reconfirmed the December 16 durable state, so no page or timestamp was changed"
   escalation_status: "none; no new urgent or decision-worthy change surfaced and no Jason message was sent"
   missing_steps: []
