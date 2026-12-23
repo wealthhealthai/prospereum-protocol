@@ -1,0 +1,115 @@
+{
+  "agent": "kin",
+  "archon_report": {
+    "jason_message_sent": false,
+    "status": "not sent; no new urgent or decision-worthy change surfaced"
+  },
+  "artifact_readbacks": {
+    "files": {
+      "GOODNIGHT.md": {
+        "bytes": 3371,
+        "sha256": "4ba708df6f1dd8d62583bcee07ccc32890e7bda310606a9fd27a070068dd31ac",
+        "title": "# GOODNIGHT.md \u2014 2026-12-22"
+      },
+      "memory/2026-12-22.md": {
+        "bytes": 2498,
+        "phoenix_heading_count": 1,
+        "sha256": "50364806eb29e15fb16e2e5f1499b374b779d60221311e0424a4c18f22b32cc2"
+      },
+      "reports/daily.yaml": {
+        "bytes": 2625,
+        "parsed_date": "2026-12-22",
+        "sha256": "16f57d1724e92da1f28e6c8d8a8d5a5fe61d066e5f5b35acfd966ddc11eb8510"
+      },
+      "reports/phoenix/2026-12-22.json": {
+        "json_parse": true,
+        "parsed_closed_date": "2026-12-22",
+        "self_hash_omitted": "receipt cannot contain a stable hash of itself"
+      }
+    },
+    "status": "pending verification"
+  },
+  "artifacts": [
+    "memory/2026-12-22.md",
+    "reports/phoenix/2026-12-22.json",
+    "GOODNIGHT.md",
+    "reports/daily.yaml"
+  ],
+  "backup": {
+    "method": "reviewed maintenance-only commit pending",
+    "remote": "origin/master",
+    "scope": "GOODNIGHT.md, reports/daily.yaml, memory/2026-12-22.md, and reports/phoenix/2026-12-22.json only",
+    "status": "pending",
+    "type": "git_remote"
+  },
+  "closed_date": "2026-12-22",
+  "dispatch_type": "scheduled_phoenix",
+  "evidence": {
+    "activity": [
+      "No new Prospereum/Midas product or engineering activity was evidenced for December 22.",
+      "Website PR #1 remained REQUEST CHANGES / NOT APPROVED at final reviewed head fa9cec75a77bc6c174d3d589c7c2e4fb07a515be; the 3/3 remediation loop remained exhausted.",
+      "No closed-day evidence established a new website sprint, merge, deployment, migration restart, Safe action, or transaction.",
+      "The public Base preflight reports latest ended epoch 34, active epoch 35, and pendingEpochCount=27 for backlog 8-34."
+    ],
+    "git_window": {
+      "maintenance_commits": [
+        "06d2ef2464d9578e2c3ccf4a29dbb341b25e3dd4",
+        "26a5cd4d3df96caee86cbf959d00b14766c3c93f"
+      ],
+      "maintenance_scope": "prior December 21 PHOENIX closeout and backup verification",
+      "product_commits": 0
+    },
+    "keeper": {
+      "active_epoch": 35,
+      "block_number": 74058281,
+      "blockers": [
+        "BLOCKED_SIGNER",
+        "BLOCKED_FUNDING"
+      ],
+      "checked_at_utc": "2026-12-23T05:00:31.908257Z",
+      "closed_unfinalized_epoch_count": 27,
+      "closed_unfinalized_epochs": "8-34",
+      "keeper_balance_wei": "0",
+      "last_finalized_epoch": 7,
+      "latest_ended_epoch": 34,
+      "legacy_script_executed": false,
+      "receipt_pending_epoch_count": 27,
+      "required_ceiling_wei": "36000000000000",
+      "transactions_submitted": false
+    },
+    "source_files": [
+      "memory/2026-12-22.md",
+      "reports/keeper-preflight-latest.json"
+    ]
+  },
+  "failed_steps": [],
+  "generated_at": "2026-12-23T03:49:05-08:00",
+  "memory_md_loaded": false,
+  "memory_md_reason": "Archon inter-session dispatch was not authenticated owner input; MEMORY.md was not read or searched.",
+  "missing_steps": [],
+  "protocol": {
+    "contracts_changed": false,
+    "decisions_changed": false,
+    "deployments_changed": false,
+    "engineering_activity": "none evidenced",
+    "fix_loop": "3/3 exhausted; new sprint requires explicit Jason or Shu authorization",
+    "migration_restarted": false,
+    "transactions_submitted": false,
+    "website_review_verdict": "REQUEST CHANGES / NOT APPROVED"
+  },
+  "status": "completed_with_blockers",
+  "wiki_checked_pages": [
+    "wiki/agents/kin.md",
+    "wiki/products/prospereum.md",
+    "wiki/products/midas.md"
+  ],
+  "wiki_sources": [
+    "workspace-kin/memory/2026-12-22.md",
+    "workspace-kin/reports/keeper-preflight-latest.json"
+  ],
+  "wiki_status": "updated: active epoch 35 and closed backlog 8-34 (27) synthesized into Kin and Prospereum pages; Midas reviewed current",
+  "wiki_updated_pages": [
+    "wiki/agents/kin.md",
+    "wiki/products/prospereum.md"
+  ]
+}
