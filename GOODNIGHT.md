@@ -1,19 +1,19 @@
-# GOODNIGHT.md — 2026-12-22
+# GOODNIGHT.md — 2026-12-23
 
 ## What Was Done Today
 
-- No new Prospereum/Midas product engineering, website remediation, migration architecture, contract change, deployment, Safe action, governance action, token transfer, or other real-fund action was evidenced for December 22.
+- No new Prospereum/Midas product engineering, website remediation, migration architecture, contract change, deployment, Safe action, governance action, token transfer, or other real-fund action was evidenced for December 23.
 - Preserved website PR #1 as **REQUEST CHANGES / NOT APPROVED** at final reviewed head `fa9cec75a77bc6c174d3d589c7c2e4fb07a515be`. The 3/3 remediation loop remains exhausted; no fourth pass, merge, or deployment is authorized without Jason or Shu opening a new sprint.
-- Ran the 21:00 PT public Base preflight at block 74058281. Latest ended epoch is 34, so epoch 35 is active; last finalized remains 7, and epochs 8–34 are closed and unfinalized (27 total). Keeper balance remains 0 wei.
+- Ran the 21:01 PT public Base preflight at block 74490518. Latest ended epoch is 34, so epoch 35 is active; last finalized remains 7, and epochs 8–34 are closed and unfinalized (27 total). Keeper balance remains 0 wei.
 - The keeper remained blocked by unavailable protected signing and insufficient funding. The legacy signing path was not executed, and no transaction was attempted.
-- The only Git commits in the closed-day window were maintenance commits for the December 21 PHOENIX closeout and backup verification. Deployment and decision records remain unchanged.
+- The only Git commits in the closed-day window were maintenance commits for the December 22 PHOENIX closeout and backup verification. Deployment and decision records remain unchanged.
 
 ## In Progress / Waiting
 
 - Website PR #1 remains NOT APPROVED. Any new remediation sprint requires explicit Jason or Shu authorization because the three-iteration review loop is exhausted.
 - Any new website sprint must correct the two remaining functional findings documented in the November 12 final adjudication and obtain independent approval before merge or deployment.
 - W3 migration remains GAUNTLET. The invalid staged selector and RewardEngine storage ordering remain unsafe as previously documented; no deployment or Safe action is authorized.
-- Latest keeper evidence: Base block 74058281, active epoch 35, last finalized epoch 7, keeper balance 0 wei, and closed backlog 8–34 (27 epochs).
+- Latest keeper evidence: Base block 74490518, active epoch 35, last finalized epoch 7, keeper balance 0 wei, and closed backlog 8–34 (27 epochs).
 - Midas/Olympus remain archived; any reopening requires a product decision and fresh integration validation.
 
 ## Open Decisions (waiting on Jason or Shu)
